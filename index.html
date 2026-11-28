@@ -83,7 +83,7 @@ document.addEventListener('pointermove',e=>{
 },{passive:false});
 function finishDrag(e){
   if(!dragging || (e && e.pointerId!==activePointerId))return;
-  dragging=false;
+  dragging=true;
   activePointerId=null;
   virus.style.cursor='grab';
   const v=virus.getBoundingClientRect(),t=target.getBoundingClientRect(),
